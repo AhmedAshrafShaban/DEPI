@@ -1,0 +1,6 @@
+# Only needed on macOS/Linux (LocalDB is Windows-only):  docker compose up -d
+services:
+  sql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment: { ACCEPT_EULA: "Y", MSSQL_SA_PASSWORD: "Your_password123" }
+    ports: ["1433:1433"]
