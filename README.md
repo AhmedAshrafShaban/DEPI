@@ -30,6 +30,14 @@
 | PDF certificates with public verification | Earnings overview | Certificate verification |
 | 🤖 AI tutor (programming Q&A) | | |
 
+## 🗺️ Project roadmap at a glance
+
+<div align="center">
+
+<img src="assets/eduhub-roadmap.png" alt="EduHub roadmap infographic" width="100%"/>
+
+</div>
+
 ## ✨ Screenshots
 
 <div align="center">
@@ -56,7 +64,7 @@ The repository follows the DEPI documentation guidelines, one folder per part.
 | 4️⃣ | 🧩 [**System Analysis & Design**](04-System-Analysis-and-Design) | 4.1 problem statement and use cases (+ 4.1b remaining use cases) · 4.2 database design (ERD, schema, SQL) · 4.3 DFD, sequence, activity, state and class diagrams · 4.4 UI/UX with real screenshots · 4.5 deployment and component diagrams · 4.6 full API docs, testing, CI/CD |
 | 5️⃣ | 💻 [**Implementation**](05-Implementation) | **Source code** (`Backend`, `Frontend`, `Database`), 5.1 code guide, 5.2 version control, 5.3 deployment and execution |
 | 6️⃣ | 🧪 [**Testing & QA**](06-Testing-and-QA) | Test plan, test cases (167 automated tests), bug reports |
-| 7️⃣ | 🎤 [**Final Presentation & Reports**](07-Final-Presentation-and-Reports) | 7.1 user manual, 7.2 technical documentation, 7.3 presentation (PPTX and PDF), 7.4 demo video storyboard |
+| 7️⃣ | 🎤 [**Final Presentation & Reports**](07-Final-Presentation-and-Reports) | 7.1 user manual, 7.2 technical documentation, 7.3 presentation (PPTX and PDF), 7.4 demo video storyboard, 7.5 roadmap infographic |
 
 ## 🏗️ Architecture
 
