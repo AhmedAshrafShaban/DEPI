@@ -125,6 +125,4 @@ More options (Docker, manual SQL script, Gemini key, tests): [`05-Implementation
 | Testing | xUnit, Moq |
 
 ## 🔗 Links
-
-- 🎬 Video demo: _add link here_
-- 🌍 Live version: _add link here_
+- 🌍 Live version: https://eduhub-project.runasp.net/
